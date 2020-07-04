@@ -1,1 +1,1 @@
-Welcome to the gloomhaven-saveloader wiki!
+* [How to Use](https://github.com/Sebaestschjin/gloomhaven-saveloader/wiki/How-to-use)
