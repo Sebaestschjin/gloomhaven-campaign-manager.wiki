@@ -31,5 +31,8 @@ Enhancements can only be saved for characters in the current party. They can als
 ## Party
 Only 4 characters can be saved and loaded. If more characters are currently created they have to be kept in multiple save files and loaded on demand. This also means that the 5 player variant of the mod is currently unsupported.
 
+## Items
+The position of items is only saved for items on the player mat. All other items are considered unequipped and will be put onto a separate deck during loading. This is a bit a bit inconvenient for bag items, as the player mat only as 3 bag slots but characters can have more than 3 bag items (#58).
+
 ## Custom components
 Components that where added by the user (e.g. clocks, counters, etc.) are currently not saved and thus can not be loaded again. They have to be saved manually.
