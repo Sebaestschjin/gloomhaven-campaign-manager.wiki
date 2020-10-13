@@ -34,5 +34,8 @@ Only 4 characters can be saved and loaded. If more characters are currently crea
 ## Items
 The position of items is only saved for items on the player mat. All other items are considered unequipped and will be put onto a separate deck during loading. This is a bit a bit inconvenient for bag items, as the player mat only as 3 bag slots but characters can have more than 3 bag items (#58).
 
+## Events
+The event decks of currently available events must be placed on their respective mats above the scenario. Otherwise the events can't be found. Note that Rift Events aren't supported at the moment and will not be saved or loaded.
+
 ## Custom components
 Components that where added by the user (e.g. clocks, counters, etc.) are currently not saved and thus can not be loaded again. They have to be saved manually.
