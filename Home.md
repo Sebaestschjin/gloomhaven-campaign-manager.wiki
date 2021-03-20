@@ -1,1 +1,2 @@
 * [How to Use](https://github.com/Sebaestschjin/gloomhaven-saveloader/wiki/How-to-use)
+* [Changes to the base mod](https://github.com/Sebaestschjin/gloomhaven-campaign-manager/wiki/Changes-to-the-base-mod)
