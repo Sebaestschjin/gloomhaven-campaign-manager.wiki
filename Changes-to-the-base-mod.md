@@ -9,3 +9,5 @@ Also when a character is removed its enhancements will be added to the character
 
 This also means the whole process of packing up a character is slower than in the regular base mod.
 
+## Extra item spaces
+After loading or unpacking a character 4 additional items spaces for bag items will be added to the left of a character sheet. Though the character sheet is not expanded, there will be additional snap points that cards will snap to, so they align with the other bag items. Those positions will also be saved and considered as bag slots 4 to 7.
