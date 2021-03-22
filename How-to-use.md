@@ -17,21 +17,25 @@ The event decks of available events must be placed on the deck for for active ev
 ## Character Abilities
 The ability cards a player has in their hand will be saved and loaded again (the order might be different though). Every other ability above level 2 is considered unlocked when it's not part of the `Advanced Abilities` anymore. Every unlocked ability (which includes the starting abilities) that is not in a players hand will be put into their secondary hand during load.
 
+Some characters have revised abilities in the Forgotten Circles expansion. Those will be exchanged automatically for all characters once you load a game.
+
 ## Enhancements
-Enhancements will be saved for active characters, characters that are currently boxed and the characters inside the class boxes where you draw from. If there's ever a conflicting enhancement active characters take precedence over boxed charachters which take precedence over the class boxes. E.g. an active Brute character has enhanced the first spot of "Eye for an Eye" with "+1". If a boxed character has enhanced that spot with "Curse" only the "+1" will be saved and "Curse" will be ignored.
+Enhancements will be saved for active characters, and the characters inside the class boxes where you draw from. If there's ever a conflicting enhancement, the active characters take precedence over once from the class boxes. E.g. an active Brute character has enhanced the first spot of "Eye for an Eye" with "+1". If a boxed character has enhanced that spot with "Curse" only the "+1" will be saved and "Curse" will be ignored.
+
+When you use the "Remove Player" button to pack up a character, all its enhancements will be applied to the character in the class box. This means all new characters will then automatically have the enhancements of your packed character.
 
 ## Party
-Only 4 characters can be saved and loaded. If more characters are currently created they have to be kept in multiple save files and loaded on demand. This also means that the 5 player variant of the mod is currently unsupported.
+The regular variant as well as the latest [5 player variant](https://steamcommunity.com/workshop/filedetails/discussion/1301493206/2138588424848943387/?ctp=5#c3105766250701339156) are supported. If you create a save from the 5 player variant and load it into a 4 player variant, the fifth character will be created as an inactive character.
+When you use the "Remove Player" button the currently active character will be packed up and its box will be moved to the bottom of the party sheet. The packed character will contain all of the item cards and quests cards that have been present at the time of packing. All other objects will be destroyed!
 
 ## Items
-The position of items is only saved for items on the player mat. All other items are considered unequipped and will be put onto a separate deck during loading. This is a bit a bit inconvenient for bag items, as the player mat only as 3 bag slots but characters can have more than 3 bag items.
+The position of items is only saved for items on the player mat. All other items are considered unequipped and will be put onto a separate deck during loading. When using the "Add Player" button the player mat will also have 4 additional bag slots on the left side of the player mat. There's no visual mat, but cards will snap to those positions. The position of the items snapped to those positions will also be saved and loaded.
 
 ## Envelopes
 Only the contents of Envelope B is saved. All other envelopes won't be considered yet.
 
 ## Scenario
 Nothing from the active scenario will be saved.
-
 
 # Custom content
 ## Scenario Tree
@@ -42,4 +46,4 @@ Some custom classes are supported as well. During save you don't have to do some
 The following classes are supported:
 * [Witcher](https://steamcommunity.com/sharedfiles/filedetails/?id=2163619993)
 
-If you'd like your class to be supported as well simply leave a note and I'll include it.
+If you'd like a specific class to be supported as well simply leave a note and I'll include it.
