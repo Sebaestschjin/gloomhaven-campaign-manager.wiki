@@ -54,6 +54,7 @@ After the save is done you can find a notebook named `Scenario Tree`. You can us
 ## Custom Classes
 Some custom classes are supported as well. During save you don't have to do something special. However if you want to load a save file containing a supported custom class first load the class box into you game. Place it somewhere onto the board.
 The following classes are supported:
+* all JotL classes
 * [Witcher](https://steamcommunity.com/sharedfiles/filedetails/?id=2163619993)
 
 If you'd like a specific class to be supported as well simply leave a note and I'll include it.
