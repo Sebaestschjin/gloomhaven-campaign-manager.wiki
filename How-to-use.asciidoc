@@ -5,7 +5,7 @@
 ## Saving/Loading
 
 First make sure that everything is setup according to the requirements listed below (e.g. some components need to be in specific places).
-Then additively load the [workshop mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2163619993) into you Gloomhaven - Fantasy Setup campaign. This will spawn a component that has a `Save` button. Hit that button and wait until you see a green chat message `Savefile created!`. There's now a floopy disc like token at the center of the table. Save this object by right clicking it using the menu entry `Save Object`. Alternatively you can copy the content from the notebook called `New Savefile` (you can find notebooks in the menu bar at the top of TTS).
+Then additively load the https://steamcommunity.com/sharedfiles/filedetails/?id=2163619993[workshop mod] into you Gloomhaven - Fantasy Setup campaign. This will spawn a component that has a `Save` button. Hit that button and wait until you see a green chat message `Savefile created!`. There's now a floopy disc like token at the center of the table. Save this object by right clicking it using the menu entry `Save Object`. Alternatively you can copy the content from the notebook called `New Savefile` (you can find notebooks in the menu bar at the top of TTS).
 
 Now load a fresh instance of the Gloomhaven - Fantasy Setup mod. Either spawn the floopy disc token you saved (go to `Objects -> Saved Objects` from the top menu), or create a new notebook `Savefile` and paste the copied content from the previous notebook. Then again spawn the workshop mod and this time hit the `Load` button. Everything will now be setup according to the save file (might take a while) and you are ready to continue your campaign. :-)
 
@@ -30,7 +30,7 @@ Enhancements will be saved for active characters, and the characters inside the 
 When you use the "Remove Player" button to pack up a character, all its enhancements will be applied to the character in the class box. This means all new characters will then automatically have the enhancements of your packed character.
 
 ### Party
-The regular variant as well as [this 5 player variant](https://steamcommunity.com/workshop/filedetails/discussion/1301493206/2138588424848943387/?ctp=5#c3105766250701339156) are supported. If you create a save from the 5 player variant and load it into a 4 player variant, the fifth character will be created as an inactive character.
+The regular variant as well as https://steamcommunity.com/workshop/filedetails/discussion/1301493206/2138588424848943387/?ctp=5#c3105766250701339156[this 5 player variant] are supported. If you create a save from the 5 player variant and load it into a 4 player variant, the fifth character will be created as an inactive character.
 When you use the "Remove Player" button the currently active character will be packed up and its box will be moved to the bottom of the party sheet. The packed character will contain all of the item cards and quests cards that have been present at the time of packing. All other objects will be destroyed!
 
 ### Items
@@ -50,15 +50,15 @@ Some examples I thought about:
 * Class boxes of custom characters, so that they will also be loaded.
 * A timer object that keeps track of your playing time you want to move over.
 * The player reference cards.
-* The [Gloomhaven Campaign Tracker](https://steamcommunity.com/sharedfiles/filedetails/?id=2223774734&searchtext=gloomhaven+scenario)
+* The https://steamcommunity.com/sharedfiles/filedetails/?id=2223774734&searchtext=gloomhaven+scenario[Gloomhaven Campaign Tracker]
 
 ### Scenario Tree
-After the save is done you can find a notebook named `Scenario Tree`. You can use that content and import at into the [Gloomhaven Scenario Tree](https://dmungin.github.io/gloomhaven-scenario-tree-ng/) for a nice overview of your scenario progress.
+After the save is done you can find a notebook named `Scenario Tree`. You can use that content and import at into the https://dmungin.github.io/gloomhaven-scenario-tree-ng/[Gloomhaven Scenario Tree] for a nice overview of your scenario progress.
 
 ### Custom Classes
 Some custom classes are supported as well. During save you don't have to do something special. However if you want to load a save file containing a supported custom class first load the class box into you game. Place it somewhere onto the board.
 The following classes are supported:
 * all JotL classes
-* [Witcher](https://steamcommunity.com/sharedfiles/filedetails/?id=2163619993)
+* https://steamcommunity.com/sharedfiles/filedetails/?id=2163619993[Witcher]
 
 If you'd like a specific class to be supported as well simply leave a note and I'll include it.
