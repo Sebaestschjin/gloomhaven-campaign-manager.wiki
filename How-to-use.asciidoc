@@ -47,6 +47,7 @@ Nothing from the active scenario will be saved.
 ### Custom Objects
 You can save and load any additional object as part of the savefile. Do achieve this, add the tag `Gloom Extension Object` to the object you want to save (right click the object and use the menu `Tags`). All objects with this tag will be saved and loaded at the exact same position with the exact same state.
 Some examples I thought about:
+
 * Class boxes of custom characters, so that they will also be loaded.
 * A timer object that keeps track of your playing time you want to move over.
 * The player reference cards.
@@ -58,6 +59,7 @@ After the save is done you can find a notebook named `Scenario Tree`. You can us
 ### Custom Classes
 Some custom classes are supported as well. During save you don't have to do something special. However if you want to load a save file containing a supported custom class first load the class box into you game. Place it somewhere onto the board.
 The following classes are supported:
+
 * all JotL classes
 * https://steamcommunity.com/sharedfiles/filedetails/?id=2163619993[Witcher]
 
